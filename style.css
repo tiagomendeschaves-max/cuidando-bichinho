@@ -1,0 +1,85 @@
+body {
+    background-color: #e0f7fa;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.bichinho {
+    font-size: 80px;
+    margin: 20px 0;
+}
+
+#contador {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+#btn-lanche {
+    background-color: #ff7043;
+}
+
+#btn-lanche:hover:not(:disabled) {
+    background-color: #f4511e;
+}
+
+#btn-brincar {
+    background-color: #29b6f6;
+}
+
+#btn-brincar:hover:not(:disabled) {
+    background-color: #039be5;
+}
+
+button:disabled {
+    background-color: #bdbdbd;
+    cursor: not-allowed;
+}
+
+#mensagem {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2e7d32;
+    margin: 20px 0;
+    min-height: 28px;
+}
+
+#btn-recomecar {
+    background-color: #78909c;
+    font-size: 14px;
+    padding: 10px 18px;
+}
+
+#btn-recomecar:hover {
+    background-color: #546e7a;
+}
